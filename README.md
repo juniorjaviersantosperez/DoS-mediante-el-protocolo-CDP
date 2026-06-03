@@ -241,4 +241,3 @@ Switch# show cdp traffic
 
 ---
 
-*Documentación generada para entrega académica — Seguridad en Redes | 2026*
