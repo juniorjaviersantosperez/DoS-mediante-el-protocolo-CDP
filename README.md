@@ -1,11 +1,17 @@
 # 🛡️ DoS mediante el protocolo CDP — Documentación Técnica
 
 **Autor:** Junior Javier Santos Perez  
-**Matrícula:** 2024-1599    
-**Herramienta:** `cdp_flood.py`  
+
+**Matrícula:** 2024-1599
+
+**Herramienta:** `cdp_flood.py` 
+
 **Plataforma de laboratorio:** GNS3 + Kali Linux 2025.3
-**Link video: https://www.youtube.com/watch?v=-uVWGdffm0c
-**Enlace GitHub: https://github.com/juniorjaviersantosperez/DoS-mediante-el-protocolo-CDP
+
+Link video: https://www.youtube.com/watch?v=-uVWGdffm0c
+
+Enlace GitHub: https://github.com/juniorjaviersantosperez/DoS-mediante-el-protocolo-CDP
+
 
 ---
 
