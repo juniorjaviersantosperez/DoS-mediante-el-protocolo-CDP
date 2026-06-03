@@ -1,10 +1,11 @@
 # 🛡️ DoS mediante el protocolo CDP — Documentación Técnica
 
 **Autor:** Junior Javier Santos Perez  
-**Matrícula:** 2024-1599  
-**Fecha:** 03 de junio de 2026  
+**Matrícula:** 2024-1599    
 **Herramienta:** `cdp_flood.py`  
 **Plataforma de laboratorio:** GNS3 + Kali Linux 2025.3
+**Link video: https://www.youtube.com/watch?v=-uVWGdffm0c
+**Enlace GitHub: https://github.com/juniorjaviersantosperez/DoS-mediante-el-protocolo-CDP
 
 ---
 
@@ -227,25 +228,6 @@ Switch# show cdp traffic
 
 ---
 
-## 📁 Estructura del Repositorio
-
-```
-cdp-flood-attack/
-├── README.md                  ← Este archivo
-├── cdp_flood.py               ← Script del ataque
-├── images/
-│   ├── imagen_01_topologia.png
-│   ├── imagen_02_cpu_switch_baseline.png
-│   ├── imagen_03_ataque_iniciado.png
-│   ├── imagen_04_cpu_switch_bajo_ataque.png
-│   ├── imagen_05_tabla_cdp_saturada.png
-│   ├── imagen_06_contramedida_aplicada.png
-│   └── imagen_07_resumen_ataque.png
-└── video/
-    └── cdp_flood_demo.mp4     ← Video de demostración (máx. 5 min)
-```
-
----
 
 ## ⚠️ Aviso Legal / Disclaimer
 
