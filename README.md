@@ -144,42 +144,39 @@ Al presionar `Ctrl+C`, el ataque se detiene limpiamente. El script imprime un **
 
 La topología fue diseñada e implementada en **GNS3** con los siguientes componentes interconectados:
 
-```
-    [SERVIDOR-KALI-1]
-    10.0.99.150 / e0
-          |
-          | (e0 - Switch-1)
-     [Switch-1]────────────────[R1]
-          |  (e2)                   f0/0
-          |
-     (e0 - Clonekali-1)
-    [Clonekali-1 / Víctima]
-    10.0.99.50
-
-     (e1 - Switch-1)
-          |
-    [kali-linux-2025.3 / Atacante]
-    10.0.99.100
-```
-
-> 📁 La imagen de la topología se encuentra en la carpeta `/images/` del repositorio.
-
+![Topología](Imagenes/imagen_01_topologia.png)
 ---
 
 ## 📸 Capturas de Pantalla
 
 Las capturas de pantalla se encuentran almacenadas en la carpeta **`/images/`** del repositorio.
+## Topología
 
-| # | Archivo | Descripción |
-|---|---------|-------------|
-| 1 | `imagen_01_topologia.png` | Topología del laboratorio en GNS3 con nombre y matrícula del estudiante |
-| 2 | `imagen_02_cpu_switch_baseline.png` | Estado del CPU del switch antes del ataque (baseline) — uso bajo normal |
-| 3 | `imagen_03_ataque_iniciado.png` | Script `cdp_flood.py` en ejecución — ataque iniciado, 165,100 frames enviados a 39,400 pps |
-| 4 | `imagen_04_cpu_switch_bajo_ataque.png` | CPU del switch bajo ataque — alerta CPUHOG del proceso CDP, uso elevado al 75% |
-| 5 | `imagen_05_tabla_cdp_saturada.png` | Tabla CDP del switch con 1,729 vecinos falsos registrados |
-| 6 | `imagen_06_contramedida_aplicada.png` | Aplicación de contramedida: `no cdp run` y `no cdp enable` en interfaz g0/0 |
-| 7 | `imagen_07_resumen_ataque.png` | Resumen final del ataque: 2,795,749 frames enviados, velocidad promedio 41,467 pps |
+![Topología](Imagenes/imagen_01_topologia.png)
 
+## CPU del Switch (Estado Inicial)
+
+![CPU Baseline](Imagenes/imagen_02_cpu_switch_baseline.png)
+
+## Inicio del Ataque
+
+![Ataque Iniciado](Imagenes/imagen_03_ataque_iniciado.png)
+
+## CPU del Switch Bajo Ataque
+
+![CPU Bajo Ataque](Imagenes/imagen_04_cpu_switch_bajo_ataque.png)
+
+## Tabla CDP Saturada
+
+![Tabla CDP Saturada](Imagenes/imagen_05_tabla_cdp_saturada.png)
+
+## Contramedida Aplicada
+
+![Contramedida](Imagenes/imagen_06_contramedida_aplicada.png)
+
+## Resumen del Ataque
+
+![Resumen](Imagenes/imagen_07_resumen_ataque.png)
 ---
 
 ## 🛡️ Medidas de Mitigación / Contramedidas
